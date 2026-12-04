@@ -70,7 +70,7 @@
                 "myElements": "Moje elementy"
             },
             "sharedWitMe": "Udostępnione dla mnie",
-            "filesHome": "Start",
+            "filesHome": "Ekran główny",
             "rootsList": "Pliki"
         },
         "moreInfo": {
@@ -766,7 +766,7 @@
             "sharedWithMe": "Udostępnione dla mnie",
             "recents": "Ostatnie"
         },
-        "filesHome": "Start",
+        "filesHome": "Ekran główny",
         "uploads": "Przesłane"
     },
     "selectionMode": {
@@ -824,7 +824,7 @@
                     "enabled": "Tutaj upuść załączniki, aby szybko dodać je do tego folderu"
                 },
                 "otherView": {
-                    "enabled": "Tutaj upuść załączniki, aby szybko dodać je do Twojego Startu"
+                    "enabled": "Tutaj upuść załączniki, aby szybko dodać je do Twojego ekranu głównego"
                 },
                 "disabled": "Nie możesz upuścić załącznika w tym miejscu"
             }
@@ -833,7 +833,7 @@
             "completed": "Wyczyść ukończone przesyłania"
         },
         "destination": {
-            "home": "Rozpoczęto przesyłanie w Pliki - Start"
+            "home": "Rozpoczęto przesyłanie w Pliki - Ekran główny"
         },
         "error": {
             "moreInfo": {
@@ -888,7 +888,7 @@
     "node": {
         "alias": {
             "name_TRASH_ROOT": "Kosz",
-            "name_LOCAL_ROOT": "Start",
+            "name_LOCAL_ROOT": "Ekran główny",
             "name_SHARED_WITH_ME_ROOT": "Udostępnione dla mnie"
         },
         "move": {
