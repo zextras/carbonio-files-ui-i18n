@@ -118,8 +118,8 @@
             "button": {
                 "confirm": "Deaktywuj"
             },
-            "header": "Deaktywuj link do elementu {{nodeName}}",
-            "body": "Po deaktywacji tego linka, tworzenie nowych udostępnień za jego pomocą stanie się niemożliwe. Każdy, kto już użył tego linka, dalej będzie miał dostęp do elementu."
+            "header": "Deaktywuj link dla współpracowników {{nodeName}}",
+            "body": "Po deaktywacji tego linka, tworzenie nowych udostępnień za jego pomocą stanie się niemożliwe. Każdy, kto już użył tego linka dla współpracowników, dalej będzie miał dostęp do elementu."
         },
         "cancel": {
             "label": "Anuluj"
@@ -282,9 +282,9 @@
                 "copyLink": "Skopiuj link"
             },
             "newCollaborationLinkGenerated": {
-                "label": "Nowy link do elementu został wygenerowany"
+                "label": "Nowy link dla współpracowników został wygenerowany"
             },
-            "copyCollaborationLink": "Link do elementu został skopiowany"
+            "copyCollaborationLink": "Link dla współpracowników został skopiowany"
         },
         "createDocument": {
             "error": {
@@ -775,7 +775,7 @@
         },
         "header": {
             "exit": "Wyjdź z trybu wybierania",
-            "unselectAll": "Odznacz wszystkie",
+            "unselectAll": "Odznacz wszystko",
             "selectAll": "Zaznacz wszystkie"
         }
     },
@@ -1078,7 +1078,7 @@
             "generateLink": "Wygeneruj Link",
             "choosePermission": "Wybierz uprawnienia, aby wygenerować link"
         },
-        "title": "Linki do elementu",
+        "title": "Linki dla współpracowników",
         "row": {
             "title": {
                 "writeAndShare": "Edytowanie i udostępnianie",
@@ -1089,7 +1089,7 @@
         "link": {
             "urlChip": {
                 "tooltip": {
-                    "copy": "Skopiuj link do elementu"
+                    "copy": "Skopiuj link dla współpracowników"
                 }
             }
         },
@@ -1103,7 +1103,7 @@
             "readOnly": "Wyświetlanie",
             "readAndShare": "Wyświetlanie i zarządzanie udostępnianiem",
             "cannotWrite": {
-                "tooltip": "Nie możesz stworzyć tego linku do elementu, ponieważ nie posiadasz uprawnień do edycji"
+                "tooltip": "Nie możesz stworzyć tego linku dla współpracowników, ponieważ nie posiadasz uprawnień do edycji"
             }
         },
         "maximumLinks": {
